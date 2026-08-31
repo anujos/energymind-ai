@@ -1,0 +1,6 @@
+{
+  "name": "EnergyMind AI",
+  "description": "Agentic AI Energy Intelligence Platform for commercial buildings with anomaly detection, multi-agent root cause analysis, and What-If simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
